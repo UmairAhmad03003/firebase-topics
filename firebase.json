@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"my-persnol-app","appId":"1:78994528373:android:6c909adecc74ba6cca803c","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"my-persnol-app","configurations":{"android":"1:78994528373:android:6c909adecc74ba6cca803c","ios":"1:78994528373:ios:e77f0750dd3b1681ca803c"}}}}}}
